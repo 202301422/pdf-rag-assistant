@@ -1,0 +1,21 @@
+"What is the difference between RAG-Sequence and RAG-Token models?"
+
+"Which pre-trained retriever and generator models do the authors use in RAG?"
+
+"What non-parametric memory index is used in the RAG paper?"
+
+"Why does the Transformer use scaled dot-product attention instead of regular dot-product attention?"
+
+"How many encoder and decoder layers are in the base Transformer model?"
+
+"What optimizer and learning rate schedule were used to train the Transformer?"
+
+"Compare how the Transformer paper and the RAG paper use sequence-to-sequence architectures."
+
+"What are the main limitations or failure cases mentioned in the RAG paper?"
+
+"How do I configure a MongoDB Atlas connection string in Express.js?"
+
+"What was the winner of the 2024 IPL?"
+
+"What is the recipe for making butter chicken?"
