@@ -22,14 +22,6 @@ A lightweight, full-stack **Retrieval-Augmented Generation (RAG)** assistant bui
 - **In-Browser PDF Upload**: Upload one or more `.pdf` files directly from the UI via `POST /api/upload` (20MB limit per file), saving to `docs/` and automatically re-indexing.
 - **Strict Grounding & Citations**: Instructs the model to answer strictly from retrieved context and cite claims inline as `[filename, p. X]`. Clicking any citation badge in the UI scrolls to and highlights the matching source card and excerpt.
 
-## Evaluation Results
-
-Evaluated against *Attention Is All You Need* (`1706.03762v7.pdf`) and *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks* (`2005.11401v4.pdf`) using `npm run eval` (8 in-scope + 3 out-of-scope queries):
-
-| Metric | Baseline (`700/100`, `topK=4`) | Tuned (`1000/150`, `topK=8`) |
-| :--- | :---: | :---: |
-| **In-Scope Retrieval Hit Rate** | 62.5% | **87.5%** |
-| **Out-of-Scope Rejection Rate** | 100.0% | **100.0%** |
 
 ## Project Structure
 
@@ -59,9 +51,9 @@ pdf-rag-assistant/
 
 2. **Configure environment**:
    ```bash
-   cp .env.example .env
+   cp .env.example 
    ```
-   Set your free Groq API key (and optional model override) in `.env`:
+   Set your free Groq API key (and optional model override) in :
    ```env
    GROQ_API_KEY=your_groq_api_key
    GROQ_MODEL=openai/gpt-oss-120b
